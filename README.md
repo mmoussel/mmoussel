@@ -9,7 +9,7 @@
 
 ## 🌐 Find Me
 
-[![Portfolio](https://mustafa.elmoussel.com/_next/static/media/portrait.6dbffa40.svg) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/mmoussel) [![Download CV](https://img.shields.io/badge/Download_CV-218A54?style=for-the-badge)](https://mustafa-elmoussel.vercel.app/Mustafa-Elmoussel.pdf)
+[![Portfolio](https://mustafa.elmoussel.com/_next/static/media/portrait.6dbffa40.svg)](https://mustafa.elmoussel.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://linkedin.com/in/mmoussel) [![Download CV](https://img.shields.io/badge/Download_CV-218A54?style=for-the-badge)](https://mustafa-elmoussel.vercel.app/Mustafa-Elmoussel.pdf)
 
 ## 💼 Experience
 
